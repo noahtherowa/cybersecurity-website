@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Security Essentials — CIA Triad, Data States & Threats</title>
+  <meta name="description" content="A concise guide to the CIA Triad, data states, authentication types, passwords, phishing, social engineering and potential threats.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap" role="main">
+    <header>
+      <div class="logo" aria-hidden="true">SEC</div>
+      <div>
+        <h1>Cyberecurity Essentials</h1>
+        <p class="lead">CIA Triad • Data states • Authentication • Passwords • Phishing • Social engineering • Threats</p>
+        
+      </div>
+    </header>
+
+    <nav aria-label="Quick navigation">
+      <button class="btn" data-scroll="#cia">CIA Triad</button>
+      <button class="btn" data-scroll="#states">Data States</button>
+      <button class="btn" data-scroll="#auth">Authentication</button>
+      <button class="btn" data-scroll="#passwords">Passwords</button>
+      <button class="btn" data-scroll="#phishing">Phishing</button>
+      <button class="btn" data-scroll="#social">Social Engineering</button>
+      <button class="btn" data-scroll="#threats">Threats</button>
+    </nav>
+
+    <main>
+      <div>
+        <section id="cia" class="card">
+          <h2>CIA Triad</h2>
+          <p>The <strong>CIA Triad</strong> stands for <strong>Confidentiality, Integrity, and Availability</strong></p>
+          <ul>
+            <li><strong>Confidentiality</strong>: Protect information from unauthorized access.</li>
+            <li><strong>Integrity</strong>: Ensure data is untampered.</li>
+            <li><strong>Availability</strong>: Ensure applications are usable by authorized users.</li>
+          </ul>
+        </section>
+
+        <section id="states" class="card">
+          <h2>Data States</h2>
+          <p>Data exists in three states</p>
+          <ul>
+            <li><strong>At rest</strong>: Stored on devices like hard drices or USBs.</li>
+            <li><strong>In transit</strong>: Moving across networks.</li>
+            <li><strong>In use</strong>: Actively being used.</li>
+          </ul>
+        </section>
+
+        <section id="auth" class="card">
+          <h2>Authentication Types</h2>
+          <ul>
+            <li><strong>What you have</strong>: Smart Cards, certificates.</li>
+            <li><strong>What you are</strong>: Biometrics - Fingerprint, Face ID</li>
+            <li><strong>What you have and know</strong>: MFA, TFA</li>
+          </ul>
+          <p>Multi-Factor Authentication (MFA) combines two or more of these for stronger protection.</p>
+        </section>
+
+        <section id="passwords" class="card">
+          <h2>Passwords</h2>
+          <p>Strong passwords are long, unique, and random. You should use a password manager and enable MFA whenever possible.</p>
+          <button id="genPass" class="btn">Generate Passphrase</button>
+          <p id="genOutput" class="output"></p>
+        </section>
+
+        <section id="phishing" class="card">
+          <h2>Phishing</h2>
+          <p>Phishing is a cyberattack using deceptive messages to steal information.</p>
+          <p>Check sender addresses, hover over links, and never share credentials through the internet.</p>
+        </section>
+
+        <section id="social" class="card">
+          <h2>Social Engineering</h2>
+          <p>Attackers manipulate people into revealing confidential data.</p>
+          <p>Verify identities and requests, especially involving money or access to personal information.</p>
+        </section>
+
+        <section id="threats" class="card">
+          <h2>Common Threats</h2>
+          <ul>
+            <li>Malware and ransomware</li>
+            <li>Insider threats</li>
+            <li>Suspicious links</li>
+
+            <li>Denial of Service (DoS)</li>
+
+          </ul>
+        </section>
+
+        <p> made with the help of AI and Cyber.org</p>
+
+      
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
